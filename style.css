@@ -10,7 +10,7 @@ body {
     background: #FCE1CD;
     min-height: 100vh;
     font-family: "Antonio", sans-serif;
-    overflow: hidden;
+    overflow-x: hidden;
 }
 
 .header{
@@ -68,12 +68,11 @@ body {
     z-index: -1;
     color: #523122;
     letter-spacing: -9px;
-    padding-top: 3rem;
 }
 
 .herocoffee-img{
     width: 32rem;
-    padding-top: 10rem;
+    padding-bottom: 2rem;
 }
 
 .herochocolate-img{
@@ -83,3 +82,19 @@ body {
     transition: 1s ease-in-out;
 }
 
+.scroll-reveal{
+    width: 100vw;
+    height: 100vh;
+    background: #523122;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title{
+    font-size: 7rem;
+    text-align: center;
+    color: #fff;
+    gap: 3rem;
+    letter-spacing: -5px;
+}
