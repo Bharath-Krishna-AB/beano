@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -5,5 +7,50 @@
 }
 
 body {
+    background: #FCE1CD;
+    min-height: 100vh;
+    font-family: "Antonio", sans-serif;
+}
+
+.header{
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    width: 30vw;
+}
+
+.logo img{
+    width: 80px;
+    height: 80px;
+
+}
     
+.header-btn-container{
+    width: 30vw;
+}
+
+.header-btn{
+    width: 6.5rem;
+    height: 2.2rem;
+    font-size: 10px;
+    font-weight: bolder;
+    color: #523122;
+    font-weight: bold;
+    transition: ease-in-out 0.7s;
+    background-color: #fef3f0;
+    border-radius: 8px;
+    border: none;
+}
+
+.header-btn:hover{
+    background: #e3a458;
+}
+
+.hero{
+    background: url();
 }
