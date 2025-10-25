@@ -112,12 +112,62 @@ body {
     animation-timeline: view();
 }
 
+
+.explore-section{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.explore-text-container{
+    gap: 1rem;
+}
+
+.explore-text{
+    font-size: 10rem;
+    color: #523122;
+}
+
+.explore-text:nth-child(2){
+    color: #E3A458;
+}
+
+.explore-btn-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.explore-btn{
+    width: 10rem;
+    height: 3rem;
+    color: #523122;
+    font-weight: bold;
+    background: #E3A458;
+    border: none;
+    border-radius: 20px;
+    transition: .55s ease-in-out;
+}
+
+.explore-btn:hover{
+    color: #E3A458;
+    background: #523122;
+}
+
+.wave-style{
+    width: 100vw;
+}
+
 /* find-in-stores section  */
 
 .find-in-stores{
     width: 100vw;
     height: 400px;
-    background: url('/assets/images/find-in-stores.png');
+    background-image: url('/assets/images/find-in-stores.png');
     display: flex;
     flex-direction: column;
     justify-content: center;
